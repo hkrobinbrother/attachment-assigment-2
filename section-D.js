@@ -52,3 +52,5 @@ function maxNumber(arr){
 }
 
 console.log(maxNumber([2,3,5,7,8,9]))
+
+
